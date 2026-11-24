@@ -25,6 +25,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import utils.transport
+import utils.session
 TOP_N = 1000
 # npm gets a larger reference set so squats of mid-popularity packages are caught.
 NPM_TOP_N = 5000
